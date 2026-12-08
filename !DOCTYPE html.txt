@@ -21,12 +21,7 @@
   </style>
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) (Replace GTM-XXXXXXX) -->
-  <noscript><iframe src="https://googletagmanager.com"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
-
-  <div class="card">
+<div class="card">
     <h1>✅ Thank You!</h1>
     <p>Your test lead was submitted. If GTM is set up properly, your <strong>GA4</strong> and <strong>Meta Lead</strong> tags just fired on this page.</p>
     <a href="index.html">← Go back and test again</a>
